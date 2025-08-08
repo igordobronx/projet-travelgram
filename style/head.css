@@ -1,0 +1,50 @@
+header{
+    padding-block: 32px;
+}
+
+#profile{
+    display: flex;
+    gap:32px;
+    align-items: flex-start;
+}
+
+#profile > div {
+    max-width: 384px; 
+    border-radius: 50%;
+}
+
+#profile h1 {
+    font: var(--text-larg);
+    color: var(--text-color-primary);
+    margin-bottom: 8px;
+}
+
+#profile p {
+    font: var(--text-md);
+}
+
+.profile-text {
+    display: flex;
+    flex-direction: column; /* empilha h1 e p */
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#lista-perfil {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 280px;
+    font-size: 12px;
+}
+
+.item-da-lista2 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
