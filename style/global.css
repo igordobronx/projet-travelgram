@@ -45,7 +45,7 @@ a:hover{   /*quando eu passar o mouse em cima ele mudar de cor*/
 
 }
 
-.container{
+.container{ /*importante essa classe para aplicar a praticamente todos nav head e footer pq alinha certo do jeito necessario */
     padding-inline: 32px; /*padding ou espaçamento da tela em linha do eixo x comparado a borda*/
     max-width: 1280px;
     margin-inline:auto; /*so vai ser mexido nas laterais o lado direito e esquerdo, deixando o elemento alinhado ao meio*/
