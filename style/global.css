@@ -32,3 +32,25 @@ body {
     background-color: var(--background-color);
 
 }
+
+a{
+    text-decoration: none; /*tirando a decoração dos links do texto dos links*/
+    color: inherit; /*cor herdada tirando a cor azul dos nomes*/
+    
+}
+
+a:hover{   /*quando eu passar o mouse em cima ele mudar de cor*/
+    color: var(--brand-color);
+    text-decoration: underline;
+
+}
+
+.container{
+    padding-inline: 32px; /*padding ou espaçamento da tela em linha do eixo x comparado a borda*/
+    max-width: 1280px;
+    margin-inline:auto; /*so vai ser mexido nas laterais o lado direito e esquerdo, deixando o elemento alinhado ao meio*/
+}
+
+.surface-color{
+    background-color: var(--surface-color);
+}
